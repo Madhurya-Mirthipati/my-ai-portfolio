@@ -1,6 +1,6 @@
-# Prompt 01: <short title>
+# Prompt 02:constraints
 
-**Task:** what I wanted the AI to do
+**Task:** Text Summarizing
 
 ## Weak prompt (before)
 ```
@@ -9,11 +9,8 @@ paste the original prompt here
 
 ## Improved prompt (after)
 ```
-ROLE:
-TASK:
-CONTEXT:
-INSTRUCTIONS / CONSTRAINTS:
-FORMAT / AUDIENCE / TONE:
+CONSTRAINTS:
+Maximum
 ```
 
 ## Scores (1 to 5)
